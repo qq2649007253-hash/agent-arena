@@ -2,3 +2,7 @@ node_modules
 dist
 .DS_Store
 .tmp-chrome-qa*/
+audit/
+output/pdf/qa/
+portfolio/rendered/
+portfolio/Agent-Arena-Game-UI-Portfolio.pdf
