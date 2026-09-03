@@ -11,5 +11,8 @@
   "devDependencies": {
     "typescript": "^5.9.2",
     "vite": "^7.1.2"
+  },
+  "dependencies": {
+    "@phosphor-icons/web": "^2.1.2"
   }
 }
